@@ -15,3 +15,10 @@ v = math.pi * 9.525**2 * 1.52 / 1e9 / .6     # cubic metres for one loose penny
 V = n * v; h = (3 * V / (math.pi * 1.2**2))**(1/3)
 print(f'whole pile: {V:.0f} cubic metres = a cone about {h:.1f} m high and {2.4*h:.1f} m wide   picture: taller than the hero, lower than the house')
 print(f'bedroom at the limit: {room*LB/G*v/(3.6576**2)*100:.1f} cm deep   picture: only up to the ankles')
+
+print('\n--- the 5 minute version (script_5min.txt) ---')
+print(f'100 pennies a day: {n/100/365.25:,.0f} years   script: about 1,095 years')
+rolls = n // 50
+print(f'rolls: {rolls:,}   script: eight hundred thousand')
+print(f'machine fee at 12.5%: ${price*.125:,.0f}   script: fifty thousand dollars')
+print(f'Virginia: {n/298_745:.1f} times as many, {n/298_745*5:.0f} wheelbarrows   script: about 670 wheelbarrows')
