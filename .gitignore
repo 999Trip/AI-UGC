@@ -3,3 +3,7 @@ __pycache__/
 .DS_Store
 pennies-film/out/
 pennies-film/voice/test_*
+pennies-film/voice/*.mp3
+pennies-film/voice/*.wav
+pennies-film/voice/_heard.json
+pennies-film/sound/*.wav

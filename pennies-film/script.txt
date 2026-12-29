@@ -1,15 +1,15 @@
 # 1 The jar
-You have a jar of pennies, and tonight you decide that it's going to buy you a house. |0.9
+You have a jar of pennies, and tonight you decide that it's going to buy you a house. |1.1
 You put one penny up on the shelf for luck, because you can spare it.
 # 2 The pile
-A normal American house costs about four hundred thousand dollars, so you need forty million pennies. |1.0
-You keep them in the bedroom, which is full at nearly eight thousand dollars, because that's all the weight the floor was built for. |1.0
-So you call a truck, but forty million pennies weigh a hundred and ten tons, and that takes at least three trucks. |0.9
+A normal American house costs about four hundred thousand dollars, so you need forty million pennies. |1.2
+You keep them in the bedroom, which is full at nearly eight thousand dollars, because that's all the weight the floor was built for. |1.5
+So you call a truck, but forty million pennies weigh a hundred and ten tons, and that takes at least three trucks. |1.2
 # 3 The bank
-The man at the bank looks at all of it, and then he asks if you've counted them. |1.2
-At one penny a second, eight hours a day with no weekends, he'll be done in almost four years. |1.0
-While he counts, you read the law, and it turns out nobody selling a house has to take your pennies. |0.9
+The man at the bank looks at all of it, and then he asks if you've counted them. |1.6
+At one penny a second, eight hours a day with no weekends, he'll be done in almost four years. |1.4
+While he counts, you read the law, and it turns out nobody selling a house has to take your pennies. |1.1
 # 4 The answer
 But they're allowed to, so all you really need is one seller who says yes.
-You find one, and almost four years later the man looks up and says you're one penny short. |1.2
-Luckily, you know exactly where it is. |1.0
+You find one, and almost four years later the man looks up and says you're one penny short. |1.7
+Luckily, you know exactly where it is. |2.3

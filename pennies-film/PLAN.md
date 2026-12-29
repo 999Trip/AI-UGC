@@ -15,8 +15,8 @@ Running thing: the lucky penny on the shelf. It is seen in line 2, again in line
 | 5 "weigh" | a big dial | the needle goes past the limit to 110 | cut | close |
 | 5 "that" | three sagging trucks drive by | the hero runs after one lost penny | wipe by the last truck | wide |
 | 6 | bank, the man looks at the pile | he takes out a very small pencil | push in on his face in the silence | wide, close |
-| 7 | the man counts, day and night flicker | the calendar pages fly, his beard grows | the clock | from above |
-| 8 | the hero on the pile with a giant law book | finds the line, slowly slides down the pile | page turn | middle |
-| 9 | a street of doors slamming, the last one opens | the seller is an old lady with a coin collection | through the door | long move |
-| 10 | the man, now with a long beard, looks up | one empty round spot in the last paper roll | push in | close |
-| 11 | the shelf, high above a hole in the bedroom floor | the hero looks up at it with no stool | hold on the penny | wide |
+| 7 | the man counts, day and night flicker | the calendar pages fly, his beard grows, then it all snaps back to day 1 | cut | wide |
+| 8 | the hero reads THE LAW on top of the pile, then wheels pennies past three sellers | each one puts up a NO PENNIES sign | walk on | middle, wide |
+| 9 | the last house, FOR SALE: PLEASE | the seller is the neighbour, with the penny still in her tea | through the door | long move |
+| 10 | stacks to the ceiling, both have long beards | one empty hole in the penny tray | push in | wide, close |
+| 11 | the shelf, above the hole in the bedroom floor | the penny falls, straight into the tea held up from below | hold | wide |
