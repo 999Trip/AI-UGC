@@ -11,5 +11,5 @@ MUSIC=[
   (S(4), at('weigh',5,-.3), 'sneaky.mp3', 0, 0),                  # the floor and the truck. Stops before the scale
   (S(7), E(8,.6), 'sneaky.mp3', 11, 0),                           # four years of counting, then the law
   (S(9), at('one',10,-.3,2), 'light-jazz.mp3', 15, 0),            # one seller says yes. Stops before "one penny short"
-  (E(11,1.9), DUR, 'light-jazz.mp3', 0, 2),                       # after the plop
+  (E(11,1.5), DUR, 'sneaky.mp3', 27.5, 3),                        # the last note of the tune, half a second after the plop
 ]
