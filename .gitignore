@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 .DS_Store
 pennies-film/out/
+pennies-film/voice/test_*
