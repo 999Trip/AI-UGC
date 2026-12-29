@@ -16,7 +16,7 @@ V = n * v; h = (3 * V / (math.pi * 1.2**2))**(1/3)
 print(f'whole pile: {V:.0f} cubic metres = a cone about {h:.1f} m high and {2.4*h:.1f} m wide   picture: taller than the hero, lower than the house')
 print(f'bedroom at the limit: {room*LB/G*v/(3.6576**2)*100:.1f} cm deep   picture: only up to the ankles')
 
-print('\n--- the 5 minute version (script_5min.txt) ---')
+print('\n--- the 5 minute version (pennies-5min/script.txt) ---')
 print(f'100 pennies a day: {n/100/365.25:,.0f} years   script: about 1,095 years')
 rolls = n // 50
 print(f'rolls: {rolls:,}   script: eight hundred thousand')

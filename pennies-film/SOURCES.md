@@ -13,7 +13,7 @@ Looked up 2026-12-29. Sums are in `MATHS.py`.
 - Assumed: 12 x 12 ft bedroom, one penny a second, 8 hours every day.
 - Invented: the jar, the lucky penny, the man at the bank, the seller who says yes.
 
-# The 5 minute version (`script_5min.txt`), looked up 2026-12-29
+# The 5 minute version (`pennies-5min/script.txt`), looked up 2026-12-29
 | In the script | Fact | Source |
 |---|---|---|
 | stopped making them in 2025 | The Mint ended circulating penny production on 12 November 2025. Collector versions can continue, and pennies are still legal tender | [PBS / AP](https://www.pbs.org/newshour/nation/u-s-mint-in-philadelphia-to-press-final-penny-as-the-1-cent-coin-gets-canceled) (read). [US Mint](https://www.usmint.gov/news/press-releases/united-states-mint-hosts-historic-ceremonial-strike-for-final-production-of-the-circulating-one-cent-coin) (search result only, page blocked) |
