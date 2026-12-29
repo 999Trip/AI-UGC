@@ -1,0 +1,19 @@
+<!doctype html><meta charset=utf8><title>short</title><style>@font-face{font-family:Sign;src:url(../pennies-film/world/sign.woff2)}@font-face{font-family:SignThin;src:url(../pennies-film/world/signthin.woff2)}@font-face{font-family:Pen;src:url(../pennies-film/world/pen.woff2)}body{margin:0}</style><canvas id=c></canvas>
+<script>
+// loads the world of pennies-film unchanged, except for the replacements in FIX, then short.js on top
+const FIX = {
+  // the lighting map must have the shape of the tall page
+  'stage.js': [["new OffscreenCanvas(480, 270)", "new OffscreenCanvas(480, 853)"], ["fillRect(0, 0, 480, 270)", "fillRect(0, 0, 480, 853)"]],
+  // four slow nights with soft edges in place of the fast flicker
+  'ch02.js': [["if (run && Math.floor(tt * 6) & 1) lit([[1180, 640, 720, '#ffe2a6'], [600, 300, 500, '#a89cba']], '#5a4c86');", "if (run) { const n = .5 - .5 * Math.cos(k * 4 * TAU); lit([[1180, 640, 720, mixc('#ffffff', '#ffe2a6', n)], [600, 300, 500, mixc('#ffffff', '#a89cba', n)]], mixc('#ffffff', '#5a4c86', n)); }"]],
+};
+const cv = document.getElementById('c'), SS = +(new URLSearchParams(location.search).get('ss') || 1); cv.width = 1080 * SS; cv.height = 1920 * SS; const ctx = cv.getContext('2d');
+(async () => {
+  for (const n of ['lib', 'look', 'chars', 'sets', 'timing', 'kit', 'places', 'stage', 'props', 'ch01', 'ch02', '/captions', '/short']) {
+    const u = n[0] === '/' ? n.slice(1) + '.js' : '../pennies-film/world/' + n + '.js'; let s = await (await fetch(u)).text();
+    for (const [a, b] of FIX[n + '.js'] || []) { if (!s.includes(a)) console.log('FIX NOT FOUND in ' + n + ': ' + a.slice(0, 60)); s = s.replace(a, () => b); }
+    const e = document.createElement('script'); e.textContent = s; document.head.appendChild(e);
+  }
+  await Promise.all(['Sign', 'SignThin', 'Pen'].map(n => document.fonts.load('40px ' + n))); window.READY = 1;
+})();
+</script>
