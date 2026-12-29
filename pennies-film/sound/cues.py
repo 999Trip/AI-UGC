@@ -7,6 +7,9 @@ SFX=[]
 for p in sorted(glob.glob(os.path.dirname(os.path.abspath(__file__))+'/cues/ch*.py')):   # one list per chapter
     q=importlib.util.spec_from_file_location('c'+os.path.basename(p)[:-3],p); m=importlib.util.module_from_spec(q); q.loader.exec_module(m); SFX+=m.SFX
 MUSIC=[
-  # (S(1), E(3), 'light-jazz.mp3', 0, 0),        # the plan
-  # (S(4), at('fifteen',5), 'sneaky.mp3', 0, 0), # trouble. Then silence before the number
+  (S(1), at('forty',3,-.3), 'light-jazz.mp3', 0, 0),              # the plan. Stops dead before the number
+  (S(4), at('weigh',5,-.3), 'sneaky.mp3', 0, 0),                  # the floor and the truck. Stops before the scale
+  (S(7), E(8,.6), 'sneaky.mp3', 11, 0),                           # four years of counting, then the law
+  (S(9), at('one',10,-.3,2), 'light-jazz.mp3', 15, 0),            # one seller says yes. Stops before "one penny short"
+  (E(11,1.9), DUR, 'light-jazz.mp3', 0, 2),                       # after the plop
 ]

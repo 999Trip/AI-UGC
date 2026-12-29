@@ -1,0 +1,3 @@
+All sounds and music: generated with ElevenLabs (Sound Effects v3, Music v2.5), December 2026, on the free plan.
+Narration: ElevenLabs, voice "Davis", model eleven_v4.
+Check the plan's licence before publishing: free-plan audio needs credit to ElevenLabs and may not cover commercial use.
