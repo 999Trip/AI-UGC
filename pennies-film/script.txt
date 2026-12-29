@@ -1,0 +1,4 @@
+# One beat per line. |0.9 at the end = 0.9 s of silence. Lines with # are notes.
+# 1 The start
+Write the first line of your story here, and make it about the person watching. |0.9
+Then write what happens next, and why that is a problem.

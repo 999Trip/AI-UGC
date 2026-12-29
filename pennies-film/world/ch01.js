@@ -1,0 +1,3 @@
+// CHAPTER 1. Every line shows a card until you draw it. Replace the loop with real shots: sh(1, 2, (t, tt, a, b) => {...}); the sample film shows how
+'use strict';
+for (let n = 1; n <= LN.length; n++) sh(n, n + 1, (t, tt, a, b) => { X.fillStyle = C.cream; X.fillRect(0, 0, W, H); const w = WD.filter(q => q[1] >= ln(n)[0] - .02 && q[1] < ln(n)[1]).map(q => q[0]); text('LINE ' + n, 960, 150, 70, C.coral); for (let i = 0; i * 6 < w.length; i++) text(w.slice(i * 6, i * 6 + 6).join(' '), 960, 330 + i * 110, 84, C.ink, { font: 'Pen' }); yo(act([[a, { m: 'flat' }, .01], [a + .4, { m: 'smirk', h: .2, by: 6 }, .3]], tt, { x: 960, y: 1090, s: .8 }), tt); });
