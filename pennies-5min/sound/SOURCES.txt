@@ -1,4 +1,4 @@
 All sounds and music: generated with ElevenLabs (Sound Effects v3, Music v2.5), December 2026, on the free plan.
+New for the 5-minute film: caper, waltz (music); coin-machine, jam, knock, door-close, switch, paid, cell, sizzle, receipt. The rest comes from the 70-second film.
 Narration: ElevenLabs, voice "Davis", model eleven_v4.
 Check the plan's licence before publishing: free-plan audio needs credit to ElevenLabs and may not cover commercial use.
-sign2 and stamp are the sign1 sound, pitched down.
