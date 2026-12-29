@@ -79,6 +79,6 @@ const OFFICE = () => ROOM('ch03off', { wall: '#c3cbb8', wall2: '#bac3ae', fy: 88
     at(420, 1010, 1, 0, () => { X.save(); X.beginPath(); X.rect(-700, -700, 1400, 704); X.clip(); at(0, 0, 1 - .45 * k, 0, () => heap(0, 0, 1000, 540, 15)); X.restore(); });
     man({ x: 1180, y: 1000, s: 1.2, legs: 0, d: -1, lx: tt > bk + .4 ? 0 : .6, ly: tt > bk + .4 ? 0 : .8, lid: tt > bk + .4 ? .35 : .55, L: [1040 + 60 * Math.sin(tt * (run ? 24 : 5)), 790], lh: 'grip', R: [1310, 790], rh: 'flat' }, tt, k);
     rect(860, 806, 880, 40, I.wood, { line: 8, dot: { a: .3 } }); rect(890, 846, 820, 250, I.wood2, { line: 8, dot: { a: .45, g0: .35, dir: [0, 1] } }); const ns = Math.floor(k * 9); for (let i = 0; i < 9; i++) if (i <= ns) stackP(1370 + (i % 5) * 76, 806 - (i > 4 ? 0 : 0), Math.max(1, Math.round((i < ns ? 1 : k * 9 % 1) * (12 + hsh(i, 2) * 16) + (i > 4 ? 12 * (i < ns) : 0))), 33, i);
-    if (run && Math.floor(tt * 6) & 1) lit([[1180, 640, 720, '#ffe2a6'], [600, 300, 500, '#a89cba']], '#5a4c86'); });
+    if (run) night(.42 * (.5 - .5 * Math.cos((tt - a) * 5))); }); // days and nights fade, never flash
     ticket(slide(t, a + .1), 'DAY ' + num(day), k > .97 ? 'DONE. ALMOST' : 'NO WEEKENDS', { head: 'COUNTING', t, kick: pulse(t, bk + .3, .3), bad: k > .97 }); }); }
 
