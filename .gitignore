@@ -20,3 +20,10 @@ pennies-5min/sound/music/*.mp3
 channel/out/
 pennies-short/out/
 tunnel/out/
+tunnel/sound/*.wav
+tunnel/sound/music/*.mp3
+tunnel/sound/sfx/*.mp3
+tunnel/voice/*.mp3
+tunnel/voice/*.wav
+tunnel/voice/_heard.json
+tunnel/voice/test_*
