@@ -30,3 +30,11 @@ tunnel/voice/test_*
 tunnel-short/out/
 tunnel-short/voice/
 tunnel-short/sound/*.wav
+bike/out/
+bike/sound/*.wav
+bike/sound/music/*.mp3
+bike/sound/sfx/*.mp3
+bike/voice/*.mp3
+bike/voice/*.wav
+bike/voice/_heard.json
+bike/voice/test_*
