@@ -6,7 +6,7 @@ import sys,os,base64,io,subprocess,glob
 from concurrent.futures import ThreadPoolExecutor
 D=os.path.dirname(os.path.abspath(__file__)); F=D; sys.path.insert(0,F+'/tools')
 import page; page.B=os.path.dirname(D); from page import film; from PIL import Image,ImageDraw
-import cuelib; N=int(round(cuelib.DUR*24)); H='tunnel-short/index.html'; P=D+'/out/pieces'; a=sys.argv[1:]
+import cuelib; N=60+int(round(cuelib.DUR*24)); H='tunnel-short/index.html'; P=D+'/out/pieces'; a=sys.argv[1:]
 def jpg(g,f): return base64.b64decode(g.evaluate(f'frame({int(f)})').split(',')[1])
 def pics(ts,o):
     c=8; im=Image.new('RGB',(270*c,480*((len(ts)+c-1)//c))); d=ImageDraw.Draw(im)
@@ -37,4 +37,4 @@ elif a[0]=='render':
     with ThreadPoolExecutor(4) as e:
         for m in e.map(piece,[(k,min(N,k+s),f'{P}/{k:05d}.mp4') for k in range(0,N,s)]): print(m,flush=True)
     open(P+'/l.txt','w').write(''.join(f"file '{x}'\n" for x in sorted(glob.glob(P+'/*.mp4')))); o=D+'/out/tunnel_short.mp4'
-    subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',P+'/l.txt','-i',F+'/sound/mix.wav','-c:v','libx264','-crf','17','-preset','medium','-pix_fmt','yuv420p','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-c:a','aac','-b:a','256k','-ar','48000','-shortest','-movflags','+faststart',o],check=True); print(o,os.path.getsize(o)>>20,'MB')
+    subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',P+'/l.txt','-i',F+'/../tunnel/cold/short.wav','-c:v','libx264','-crf','17','-preset','medium','-pix_fmt','yuv420p','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-c:a','aac','-b:a','256k','-ar','48000','-shortest','-movflags','+faststart',o],check=True); print(o,os.path.getsize(o)>>20,'MB')

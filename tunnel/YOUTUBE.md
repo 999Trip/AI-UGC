@@ -1,6 +1,6 @@
 # YouTube text for the tunnel film
 
-Title: Could you actually dig a tunnel to work?
+Title: Could you dig a tunnel to work?
 
 Description:
 Your office is two miles away and the traffic is terrible, so you start digging. How long would it really take one person with a shovel?

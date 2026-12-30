@@ -38,3 +38,5 @@ bike/voice/*.mp3
 bike/voice/*.wav
 bike/voice/_heard.json
 bike/voice/test_*
+tunnel/cold/*.wav
+tunnel/cold/*.mp4
