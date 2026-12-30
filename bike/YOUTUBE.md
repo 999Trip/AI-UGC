@@ -12,10 +12,11 @@ Your electric bill is $165 and you own an exercise bike. So you pedal for eight 
 
 How many people would it take to run one normal house? It gets out of hand quickly.
 
-Music: "Marty Gots a Plan", "Investigations", "No Good Layabout", "Local Forecast - Elevator" and "Walking Along" by Kevin MacLeod (incompetech.com)
-Licensed under Creative Commons: By Attribution 4.0 License
-http://creativecommons.org/licenses/by/4.0/
+Music: "Marty Gots a Plan", "Investigations", "No Good Layabout", "Local Forecast - Elevator" and "Walking Along" by Kevin MacLeod (incompetech)
+License: Creative Commons Attribution 4.0 (CC BY 4.0)
 
-#animation #electricity #explained #science #whatif
+#whatif #science #electricity
 
 The music lines must stay in: they are the price of using the music for free. Everything else (sounds, voice) needs no credit.
+
+Tags box: what if, what if you, what would happen if, could you, could you actually, science, science explained, animation, animated, explained, electricity, electric bill, bike generator, pedal power, human power, power a house with a bike, energy
