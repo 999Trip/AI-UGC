@@ -44,9 +44,11 @@ function youHead(p, t) { const h = p.h, d = h < 0 ? -1 : 1, a = Math.abs(h), ski
     eye(ex - sp, -8, 21 * (h > .5 ? .86 : 1), 26, p.lx, p.ly, L, skin, C.B0); eye(ex + sp, -8, 21 * (h < -.5 ? .86 : 1), 26, p.lx, p.ly, L, skin, C.B0);
     line([[ex - sp - 23, -43 - p.by + p.bl * 12], [ex - sp, -49 - p.by], [ex - sp + 21, -45 - p.by - p.bl * 12]], 9.5, C.B0, { sm: true, taper: .35 }); line([[ex + sp - 21, -45 - p.by - p.br * 12], [ex + sp, -49 - p.by], [ex + sp + 23, -43 - p.by + p.br * 12]], 9.5, C.B0, { sm: true, taper: .35 });
     line([[ex + 4 * d, 8], [ex + 17 * d, 22], [ex + 3 * d, 26]], 5, C.B0, { sm: true, rough: .5, step: 6 });
-    mouth(p.m, ex * 1.05, 48, .92, d, C.B0, skin); if (p.beard) beardFace(p, ex); if (p.mask) maskUp(ex); if (p.shades != null) shades(p.shades, ex, h); if (p.hat) at(p.hat[0], p.hat[1], p.hat[3] || 1, p.hat[2] || 0, topHat); }); }
+    mouth(p.m, ex * 1.05, 48, .92, d, C.B0, skin); if (p.stub) stubble(p.stub, ex); if (p.beard) beardFace(p, ex); if (p.mask) maskUp(ex); if (p.shades != null) shades(p.shades, ex, h); if (p.hat) at(p.hat[0], p.hat[1], p.hat[3] || 1, p.hat[2] || 0, topHat); }); }
+// the first days of a beard: short hairs on the jaw. n 0..1
+function stubble(n, ex) { for (let i = 0; i < 46; i++) { const a = rad(12 + 156 * hsh(i, 71)), r = 58 + 20 * hsh(i, 72), x = Math.cos(a) * r * .88, y = Math.sin(a) * r; if (hsh(i, 73) > n || (Math.abs(x - ex) < 42 && y > 24 && y < 68)) continue; line([[x, y], [x + 2, y + 7 + 9 * n]], 5, C.B0); } }
 // a beard that grows: p.beard 0..1, p.blen = how far it falls. Hugs the jaw, the mouth stays visible
-function beardFace(p, ex) { const k = p.beard, L = p.blen ?? 150; shape([[-84, -6], [-92, 40], [-80, 92], [-50, 96 + L * .5 * k], [-14, 92 + L * k], [26, 96 + L * .8 * k], [58, 104], [90, 60], [90, 0], [76, 14], [60, 36], [ex + 34, 34], [ex + 36, 62], [ex, 76], [ex - 34, 62], [ex - 34, 32], [-52, 34], [-66, 14]], C.B1, { ...L0, sm: true, seed: 61, line: 6.5, step: 9, pen: { a: .75, gap: 7, w: 3.2, ang: 78 } }); }
+function beardFace(p, ex) { const k = p.beard, L = p.blen ?? 150; shape([[-78, -8], [-82, 40], [-74, 88], [-50, 96 + L * .5 * k], [-14, 92 + L * k], [26, 96 + L * .8 * k], [58, 100], [82, 58], [82, -4], [74, 14], [60, 36], [ex + 34, 34], [ex + 36, 62], [ex, 76], [ex - 34, 62], [ex - 34, 32], [-52, 34], [-66, 14]], C.B3, { ...L0, sm: true, seed: 61, line: 6.5, step: 9, pen: { a: .5, col: C.B1, gap: 10, w: 3, ang: 78 } }); }
 function maskUp(ex) { shape([[-80, -50], [-30 + ex, -66], [ex, -54], [30 + ex, -66], [82, -48], [80, -22], [44 + ex, -26], [ex, -34], [-44 + ex, -26], [-78, -24]], C.B3, { ...L0, sm: true, seed: 63, line: 6, pen: { a: .3, gap: 9 } }); }
 function topHat() { shape([[-46, 0], [-52, -96], [52, -96], [46, 0]], C.B0, { ...L0, seed: 64, line: 6, pen: { a: .8, col: C.B1, gap: 7, w: 3 } }); shape([[-48, -4], [-50, -28], [50, -28], [48, -4]], C.B3, { ...L0, seed: 65, line: 4 }); shape([[-80, 6], [-70, -8], [70, -8], [80, 6], [40, 14], [-40, 14]], C.B0, { ...L0, seed: 66, line: 6 }); }
 function you(p, t, prop = {}) { p = { ...POSE0, ...p }; at(p.x, p.y, p.s, p.rot, () => { const hy = -168 + p.hip, sx = p.lean, sh = hy - 172 * p.sq, d = p.h < 0 ? -1 : 1; // feet at 0, hip, shoulder
@@ -54,15 +56,20 @@ function you(p, t, prop = {}) { p = { ...POSE0, ...p }; at(p.x, p.y, p.s, p.rot,
   if (p.only !== 'arms' && p.legs) { leg(p.lf, -23, p.ll, 1); leg(p.rf, 23, p.rl, 1); }
   const SL = [sx - 44, sh + 34], SR = [sx + 44, sh + 34], arm = (S, T, hk, e, seed) => { const tgt = [S[0] + T[0], S[1] + T[1]], [k, c] = ik(S, tgt, 84, 80, e), an = Math.atan2(c[1] - k[1], c[0] - k[0]) * 180 / Math.PI; limb([S[0], S[1]], k, c, p.sleeve ? 58 : 50, p.sleeve ? 46 : 36, p.sleeve || C.B1, { ...L0, seed, bend: .5, cap: 1, dot: p.sleeve ? { a: .4, g0: .4 } : null, pen: p.sleeve ? null : { a: .8, gap: 7.5, w: 3.4 } }); const fl = Math.abs(an) > 90 ? -1 : 1; hand(hk, c[0], c[1], fl < 0 ? 180 - an : an, .98, C.B2, C.B0, fl, 5.2); return [c, an]; };
   const nearR = d > 0; let H1, H2;
+  // the front sleeve grows out of the hoodie: its round end loses the outline on the chest side. Not when the forearm itself lies there
+  const collar = () => { shape([[sx - 42, sh + 2], [sx, sh + 30], [sx + 42, sh + 2], [sx + 26, sh - 22], [sx - 26, sh - 22]], C.B0, { ...L0, sm: true, seed: 52, line: 5 }); line([[sx - 13, sh + 24], [sx - 15, sh + 62]], 4.5, C.B4, { rough: 1.4 }); line([[sx + 13, sh + 24], [sx + 16, sh + 54]], 4.5, C.B4, { rough: 1.4 }); };
+  const near = () => { const S = nearR ? SL : SR, H = nearR ? (H1 = arm(SL, p.la, p.lh, p.le, 41)) : (H2 = arm(SR, p.ra, p.rh, p.re, 42)); if (p.sleeve || p.suit || p.only === 'arms') return; const c = H[0], an = rad(H[1]), k = [c[0] - 80 * Math.cos(an), c[1] - 80 * Math.sin(an)], q = clamp(((S[0] - k[0]) * (c[0] - k[0]) + (S[1] - k[1]) * (c[1] - k[1])) / 6400); if (Math.hypot(S[0] - lerp(k[0], c[0], q), S[1] - lerp(k[1], c[1], q)) < 56) return;
+    const m = nearR ? 1 : -1; X.save(); X.beginPath(); X.ellipse(S[0] + m * 11, S[1] + 3, 25, 29, 0, 0, TAU); X.clip(); shape([[sx - 200, sh - 100], [sx + 200, sh - 100], [sx + 200, sh + 200], [sx - 200, sh + 200]], C.B1, { ...L0, sm: false, line: 0, seed: 51, pen: { a: .8, gap: 7.5, w: 3.4 } }); collar(); X.restore(); };
   if (p.back) { H1 = arm(SL, p.la, p.lh, p.le, 41); H2 = arm(SR, p.ra, p.rh, p.re, 42); } else if (nearR) H2 = arm(SR, p.ra, p.rh, p.re, 42); else H1 = arm(SL, p.la, p.lh, p.le, 41);
   if (prop.mid) prop.mid(H1, H2);
   if (p.only !== 'arms') {
   shape([[sx - 58, sh + 22], [sx - 36, sh - 3], [sx + 36, sh - 3], [sx + 58, sh + 22], [sx * .5 + 62, (hy + sh) / 2], [58, hy + 14], [0, hy + 21], [-58, hy + 14], [sx * .5 - 62, (hy + sh) / 2]], C.B1, { ...L0, sm: true, seed: 51, line: 7, pen: { a: .8, gap: 7.5, w: 3.4 } });
-  shape([[sx - 42, sh + 2], [sx, sh + 30], [sx + 42, sh + 2], [sx + 26, sh - 22], [sx - 26, sh - 22]], C.B0, { ...L0, sm: true, seed: 52, line: 5 }); line([[sx - 13, sh + 24], [sx - 15, sh + 62]], 4.5, C.B4, { rough: 1.4 }); line([[sx + 13, sh + 24], [sx + 16, sh + 54]], 4.5, C.B4, { rough: 1.4 });
+  collar();
   line([[-34, hy - 20], [-27, hy - 50], [27, hy - 50], [34, hy - 20]], 4.5, C.B0, { rough: 1 });
   if (typeof p.suit === 'function') p.suit(sx, sh, hy, p.h); else if (p.suit) suitOn(sx, sh, hy, p.h);
+  if (p.beard && !p.back) near();   // the beard falls over the sleeves
   at(sx + p.h * 8, sh + 4, 1, 0, () => { limb([0, 14], [0, -4], [0, -24], 44, 42, C.B2, { ...L0, line: 5 }); youHead(p, t); }); }
-  if (!p.back) { if (nearR) H1 = arm(SL, p.la, p.lh, p.le, 41); else H2 = arm(SR, p.ra, p.rh, p.re, 42); }
+  if (!p.back && !(p.beard && p.only !== 'arms')) near();
   if (prop.top) prop.top(H1, H2); }); }
 const walk = (t, sp = 1, len = 62) => { const a = t * sp * TAU, f = u => [Math.cos(u) * len, -Math.max(0, Math.sin(u)) * 30]; return { lf: f(a), rf: f(a + Math.PI), hip: 5 + 6 * Math.cos(a * 2), la: [-30 - Math.cos(a) * 62, 138], ra: [30 + Math.cos(a) * 62, 138], curl: Math.sin(a * 2) * 3 }; };
 // ---------- printed people ----------
