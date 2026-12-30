@@ -1,3 +1,26 @@
 from cuelib import ln,after,wt,DUR,S,E,at
+# lines 1 to 12: the car, the bus, the kitchen, the fence, the plan
 SFX=[
+  (.05,'street.mp3',-13,{'src':12,'dur':7.2,'fo':1.2,'snap':0}),
+  (at('office',1,.2),'dog.mp3',-10,{'src':2,'dur':1.2}),
+  (S(3,.05),'truckidle.mp3',-13,{'src':2,'dur':3.2,'fo':.5}),
+  (at('behind',3,-.1),'airbrake.mp3',-12,{'dur':1.2,'fo':.4}),
+  (at('kitchen',4,.1),'creak.mp3',-6,{'dur':.9}),
+  (at('roll',4),'rustle.mp3',-8,{'dur':.9}),
+  (at('digging',4,-.05),'shovel.mp3',-1),
+  (E(4,.45),'dirt.mp3',-7,{'dur':.7}),
+  (S(5,.1),'birds.mp3',-16,{'dur':7,'fo':1}),
+  (at('trimming',6,-.1),'scissors.mp3',-3,{'dur':.8}),
+  (at('hedge',6),'scissors.mp3',-4,{'src':1.4,'dur':.7}),
+  (E(6,.5),'scissors.mp3',0,{'src':2.7,'dur':.6}),
+  (at('small',7,-.2),'scribble.mp3',-9,{'src':.5,'dur':2.2}),
+  (at('stay',7,-.1),'flag.mp3',-7),
+  (E(8,.5),'thud.mp3',-1),
+  (at('one',9,.1),'thud.mp3',-3),
+  (at('shovel',9,-.6),'shovel.mp3',-5),
+  (at('foot',10,-.3),'shovel.mp3',-8),
+  (E(10,.6),'shovel.mp3',-6),
+  (E(11,.4),'ding.mp3',-11,{'dur':1.6,'fo':.8}),
+  (at('sum',12,-.1),'crumple.mp3',-8,{'dur':.9}),
+  (E(12,.45),'doorclose.mp3',-4,{'dur':.5}),
 ]
