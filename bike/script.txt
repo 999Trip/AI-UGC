@@ -1,5 +1,7 @@
 # 1 The bill
-Your electric bill arrives on a Tuesday morning, and you open it while you're making a slice of toast. |1.25
+This toast is powered by your legs. |0.95
+It isn't going well, and it all started with your electric bill. |1.25
+The bill arrives on a Tuesday morning, and you open it while you're making toast the normal way. |1.25
 It's a hundred and sixty five dollars, so you read it again to be sure, and the toast burns. |1.75
 You've tried turning off the lights, and you've tried wearing a coat indoors, but the number just keeps going up. |1.45
 Then you look at the exercise bike, which you bought two years ago, and which mostly holds your coats. |1.55
