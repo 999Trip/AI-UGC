@@ -11,7 +11,6 @@ SFX=[
   (E(4,.45),'dirt.mp3',-7,{'dur':.7}),
   (S(5,.1),'birds.mp3',-16,{'dur':7,'fo':1}),
   (at('trimming',6,-.1),'scissors.mp3',-3,{'dur':.8}),
-  (at('hedge',6),'scissors.mp3',-4,{'src':1.4,'dur':.7}),
   (E(6,.5),'scissors.mp3',0,{'src':2.7,'dur':.6}),
   (at('small',7,-.2),'scribble.mp3',-9,{'src':.5,'dur':2.2}),
   (at('stay',7,-.1),'flag.mp3',-7),
