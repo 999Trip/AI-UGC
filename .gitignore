@@ -27,3 +27,6 @@ tunnel/voice/*.mp3
 tunnel/voice/*.wav
 tunnel/voice/_heard.json
 tunnel/voice/test_*
+tunnel-short/out/
+tunnel-short/voice/
+tunnel-short/sound/*.wav
