@@ -40,3 +40,6 @@ bike/voice/_heard.json
 bike/voice/test_*
 tunnel/cold/*.wav
 tunnel/cold/*.mp4
+bike-short/out/
+bike-short/voice/
+bike-short/sound/*.wav
