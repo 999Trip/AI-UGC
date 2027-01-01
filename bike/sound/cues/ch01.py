@@ -2,11 +2,15 @@ from cuelib import ln,after,wt,DUR,S,E,at
 # lines 1 to 33: the bill, the battery, the toast, the first day
 B='bike.mp3'
 SFX=[
-  (0,B,-10,{'src':3,'dur':2.6,'fo':.5}),
+  (0,B,-10,{'src':3,'dur':4.6,'fo':.5}),
   (.02,'spark.mp3',-9,{'src':3.0,'dur':.6}),
-  (at('well',2,-.1),'panting.mp3',-8,{'src':.4,'dur':1.8,'fo':.4}),
-  (at('bill',2,-.1),'newspaper.mp3',-8,{'src':0.4,'dur':1.2}),
-  (at('arrives',3),'thud.mp3',-9),
+  (at('going',2,-.1),'panting.mp3',-8,{'src':.4,'dur':1.8,'fo':.4}),
+  (at('when',3,-.05),'newspaper.mp3',-8,{'src':0.4,'dur':1.2}),
+  (at('tuesday',3),'thud.mp3',-9),
+  (.1,'swish.mp3',-5),
+  (at('whole',2),'hum.mp3',-10,{'dur':1.8,'fo':.5}),
+  (at('whole',2,-.05),'lightswitch.mp3',-5,{'src':.6,'dur':.4}),
+  (at('well',2,-.12),'pop.mp3',-4,{'src':.4,'dur':.6}),
   (at('toast',3),'pop.mp3',-6,{'src':0.4,'dur':0.6}),
   (at('hundred',4,-.1),'thud.mp3',-3),
   (at('burns',4,-.05),'sizzle.mp3',-6,{'dur':1.8,'fo':.8}),

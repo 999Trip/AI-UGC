@@ -1,22 +1,22 @@
 # 1 The bill
-This toast is powered by your legs. |0.95
-It isn't going well, and it all started with your electric bill. |1.25
-The bill arrives on a Tuesday morning, and you open it while you're making toast the normal way. |1.25
-It's a hundred and sixty five dollars, so you read it again to be sure, and the toast burns. |1.75
-You've tried turning off the lights, and you've tried wearing a coat indoors, but the number just keeps going up. |1.45
-Then you look at the exercise bike, which you bought two years ago, and which mostly holds your coats. |1.55
-It has pedals and you have legs, so you decide that from now on you'll make your own electricity. |1.45
-There's a woman from the power company outside, reading your meter, and you tell her that she can stop coming. |1.35
-She writes something down, and she says she'll see you next month. |1.85
+You're never paying an electric bill again. |0.35
+Your whole house is going to run on this bike, so you start with one slice of toast, and it isn't going well. |0.70
+It all started on Tuesday, when you opened your electric bill while you were making toast the normal way. |0.70
+It's a hundred and sixty five dollars, so you read it again to be sure, and the toast burns. |1.20
+You've tried turning off the lights, and you've tried wearing a coat indoors, but the number just keeps going up. |0.90
+Then you look at the exercise bike, which you bought two years ago, and which mostly holds your coats. |1.00
+It has pedals and you have legs, so you decide that from now on you'll make your own electricity. |0.90
+There's a woman from the power company outside, reading your meter, and you tell her that she can stop coming. |0.80
+She writes something down, and she says she'll see you next month. |1.30
 # 2 The battery
 You take off the coats, and you hook the bike up to a generator, and the generator fills up a big battery.
-You don't plug it into the wall, because power can run back down the line and kill somebody who's fixing it. |1.45
-So everything in your house will have to run off the battery, and the battery runs off you. |1.45
-An average American home uses about twenty nine kilowatt hours a day, and you've no idea if that's a lot. |1.65
-You decide to find out with something small, so you start with the toast. |1.45
+You don't plug it into the wall, because power can run back down the line and kill somebody who's fixing it. |0.90
+So everything in your house will have to run off the battery, and the battery runs off you, and there's only one of you. |0.90
+An average American home uses about twenty nine kilowatt hours a day, and you've no idea if that's a lot. |1.10
+You decide to find out with something small, so you start with the toast. |0.90
 # 3 The toast
-You plug the toaster straight into the bike, and you pedal until you can hear your own heart. |1.25
-After two minutes you check the bread, and it's about as warm as your hand. |1.75
+You plug the toaster straight into the bike, and you pedal until you can hear your own heart. |0.70
+After two minutes you check the bread, and it's about as warm as your hand. |1.20
 It turns out that somebody's already tried this, and he was a lot better at it than you.
 In twenty fifteen an Olympic cyclist called Robert Forstemann, whose thighs were twenty nine inches around, raced against a toaster. |1.55
 He had to pedal at about seven hundred watts, which is roughly what it takes to brown one slice of bread. |1.25

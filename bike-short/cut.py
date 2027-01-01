@@ -2,7 +2,7 @@
 import sys,os,re,json,numpy as np,soundfile as sf
 D=os.path.dirname(os.path.abspath(__file__)); T=D+'/../bike'
 s=open(T+'/world/timing.js').read(); LN=json.loads(re.search(r'LN=(\[\[.*?\]\]),WD',s).group(1)); WD=json.loads(re.search(r'WD=(\[\[.*?\]\]);',s).group(1))
-PICK=[(1,.8),(2,.7),(7,.8),(25,.6),(26,1.0),(27,1.85),(29,.9),(46,.9),(47,.8),(50,.9),(51,.9),(52,1.1),(53,1.5)]   # line of the film, seconds kept after it
+PICK=[(1,.33),(2,.62),(25,.6),(26,1.0),(27,1.85),(29,.9),(46,.9),(47,.8),(50,.9),(51,.9),(52,1.1),(53,1.5)]   # line of the film, seconds kept after it
 SKIP={46:4}   # words left out at the start of a line
 WEAK=set("A AN THE OF TO AND YOUR YOU IN IT ONE THAT'S SO WITH ALL BY ON JUST ALMOST OVER LITTLE CUBIC SAY".split()); F=24; v,R=sf.read(T+'/voice/voice.wav'); seg=[]; t=0; o=[]; nl=[]; nw=[]; cap=[]
 text=[re.sub(r'\s*\|.*','',l).strip() for l in open(T+'/script.txt') if l.strip() and l[0]!='#']
