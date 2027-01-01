@@ -8,8 +8,8 @@ Could you power your house with a bike? You get a $165 electric bill, so you dec
 Music: "Marty Gots a Plan", "Investigations" and "No Good Layabout" by Kevin MacLeod (incompetech)
 License: Creative Commons Attribution 4.0 (CC BY 4.0)
 
-#shorts #whatif #science #electricity
+#shorts #science #physics
 
 Related video: the full bike film (post that one first).
 
-Tags box: what if, what if you, what would happen if, could you, could you actually, shorts, science, science explained, animation, animated, explained, electricity, electric bill, bike generator, pedal power, human power, power a house with a bike, energy
+Tags box: can you power a house with a bicycle, power a house with a bike, how many cyclists to power a house, how much electricity can a bike generate, how many watts to power a house, olympic cyclist, cycling, cyclist, toaster, watt, electricity, could you, what if, what happens if, science, physics, animation, shorts

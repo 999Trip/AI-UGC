@@ -15,8 +15,8 @@ First you have to make one slice of toast. Then you need a hot shower. Then you 
 Music: "Marty Gots a Plan", "Investigations", "No Good Layabout", "Local Forecast - Elevator" and "Walking Along" by Kevin MacLeod (incompetech)
 License: Creative Commons Attribution 4.0 (CC BY 4.0)
 
-#whatif #science #electricity
+#whatif #science #physics
 
 The music lines must stay in: they are the price of using the music for free. Everything else (sounds, voice) needs no credit.
 
-Tags box: what if, what if you, what would happen if, could you, could you actually, science, science explained, animation, animated, explained, electricity, electric bill, bike generator, pedal power, human power, power a house with a bike, energy
+Tags box: can you power a house with a bicycle, power a house with a bike, how many cyclists to power a house, how much electricity can a bike generate, how many watts to power a house, olympic cyclist, cycling, cyclist, toaster, watt, electricity, could you, what if, what happens if, science, physics, animation
