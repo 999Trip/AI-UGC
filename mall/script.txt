@@ -1,6 +1,6 @@
 # 1 Day nine
-You're brushing your teeth in the mall fountain. |0.50
-It's day nine, and so far nobody's noticed, except maybe the woman who sells the pretzels. |0.60
+You secretly live in a mall. |0.35
+It's day nine, and you're brushing your teeth in the fountain, and so far nobody's noticed, except maybe the woman who sells the pretzels. |0.60
 Somebody once lived in a mall for a lot longer than that, and you'd like to beat them. |0.85
 It started when your landlord raised the rent, and you went to the mall to feel better about it. |0.50
 It was warm in there, and there was music, and somebody handed you a free piece of pretzel. |0.60
