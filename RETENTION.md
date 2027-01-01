@@ -18,3 +18,6 @@ Seen: titles, views and descriptions. Not seen: transcripts or the videos themse
 
 **Our opening:** line 1 says the goal in under 10 words. Line 2 says how, and it already goes wrong. Line 3 goes back to how it started.
 Never open on a detail (a slice of toast) the viewer can't place yet. Test: would line 1 make sense to somebody who hasn't seen the title?
+
+## Length
+Films can be 8, 10, 15 or 20 minutes. Never under 8:00 (ads in the middle). Pick the topic first, then the length: 15 minutes needs enough new problems for one every 60 to 75 seconds, so about 12 to 15 of them. If a chapter can be cut without anyone missing it, cut it.
