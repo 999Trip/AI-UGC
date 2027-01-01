@@ -1,86 +1,99 @@
 # 1 Day nine
-You're brushing your teeth in the mall fountain. |0.95
-It's day nine, and so far nobody's noticed, except maybe the woman who sells the pretzels. |1.45
-It started when your landlord raised the rent, and you went to the mall to feel better about it. |1.25
-It was warm in there, and there was music, and somebody handed you a free piece of pretzel. |1.35
-An average American apartment costs about one thousand seven hundred and seventy six dollars a month, and yours doesn't have a fountain. |1.55
-So you sat down in a massage chair, and you started to wonder how long you could stay. |1.65
-You've got one bag and one rule, which is that nobody can ever find out that you live here. |1.45
+You're brushing your teeth in the mall fountain. |0.50
+It's day nine, and so far nobody's noticed, except maybe the woman who sells the pretzels. |0.60
+Somebody once lived in a mall for a lot longer than that, and you'd like to beat them. |0.85
+It started when your landlord raised the rent, and you went to the mall to feel better about it. |0.50
+It was warm in there, and there was music, and somebody handed you a free piece of pretzel. |0.60
+An average American apartment costs about one thousand seven hundred and seventy six dollars a month, and yours doesn't have a fountain. |0.85
+So you sat down in a massage chair, and you started to wonder how long you could stay. |0.85
+You've got one bag and one rule, which is that nobody can ever find out that you live here. |0.60
 # 2 The first night
-At nine o'clock the shops pull their gates down, and you're inside a photo booth with your feet up. |1.45
-The lights go off one row at a time, and for a minute it feels like you own the place. |1.35
-Then you find out that a mall at night isn't empty at all. |1.25
-There's a guard who walks around with a flashlight, and there's a man who drives a floor polisher until three in the morning. |1.45
-There are cameras as well, and a photo booth turns out to be a very bad bed. |1.25
-Around four you lean on the wrong button, and it takes four pictures of you. |1.95
-By ten the gates go up again, and you walk out like you've just arrived. |1.25
-The pretzel woman holds out a sample, and she looks at your hair for quite a long time. |1.75
+At nine o'clock the shops pull their gates down, and you're inside a photo booth with your feet up. |0.60
+The lights go off one row at a time, and for a minute it feels like you own the place. |0.60
+Then you find out that a mall at night isn't empty at all. |0.50
+There's a guard who walks around with a flashlight, and there's a man who drives a floor polisher until three in the morning. |0.60
+There are cameras as well, and a photo booth turns out to be a very bad bed. |0.50
+Around four you lean on the wrong button, and it takes four pictures of you. |1.30
+By ten the gates go up again, and you walk out like you've just arrived. |0.50
+The pretzel woman holds out a sample, and she looks at your hair for quite a long time. |0.90
+Still, that's one night, and you're going for the record. |0.60
 # 3 The boy behind the strollers
 You're not the first person who's tried this, and some of them didn't get very far.
-In twenty fourteen, a boy of fourteen moved into a big store in Texas that was open all night. |1.35
-He made one little camp behind the boxes of strollers, and another one behind the toilet paper. |1.35
-Nobody saw him for at least two days, and some reports say it was four. |1.35
-What gave him away was the trash, because he'd left a trail of it that led right to him. |1.55
-So you make a second rule, and from now on you carry your trash around like it's a handbag. |1.65
+In twenty fourteen, a boy of fourteen moved into a big store in Texas that was open all night. |0.60
+He made one little camp behind the boxes of strollers, and another one behind the toilet paper. |0.60
+Nobody saw him for at least two days, and some reports say it was four. |0.60
+What gave him away was the trash, because he'd left a trail of it that led right to him. |0.85
+So you make a second rule, and from now on you carry your trash around like it's a handbag. |0.85
 # 4 The money
-After two weeks you've got a routine, and you feel so clever that you sit down and do the sums. |1.35
-You're saving all of your rent, but you can't cook, so every single meal comes from the food court. |1.35
-Let's say that's twelve dollars, three times a day, which is one thousand and eighty dollars a month. |1.55
-You also need a shower, so you join the gym upstairs, and that's another forty. |1.35
-That still leaves you more than six hundred dollars ahead, and it would be a great plan in any other building. |1.35
-But you live in a place that was built to sell you things, and you walk past all of it in your socks. |1.65
-By the end of the month you own a waffle maker, a telescope and three candles. |1.45
-You've saved eleven dollars. |1.95
-# 5 The man under the stairs
-There's a man in Shanghai who did it better, and he didn't even hide very well. |1.25
-In twenty twenty three, he was found living under a staircase in a shopping mall, and he'd been there for about six months. |1.45
-He had a tent and a mattress, and he had a desk with a computer and a proper office chair. |1.45
-A guard had found him near the start, and he'd told the guard that he only needed a quiet place to study. |1.35
-The guard thought that sounded fair, so he let him stay. |1.75
-Then one day in October a different guard looked under the stairs, and that guard called the police. |1.65
-So it isn't really the cameras that you need to worry about, because it's whoever's working on Tuesday. |1.65
-# 6 The indoor problem
-By the end of the second month, something strange is happening, and it's got nothing to do with the guards. |1.25
-Your mall doesn't have any windows, so you've stopped knowing what the weather's doing, or if there still is any. |1.45
-Let's say the music is a three hour tape, and the doors are open for eleven hours a day. |1.25
-That means you've now heard the same love song more than two hundred times. |1.75
-You know which stair squeaks, and you know when the fountain gets switched off, and you've started to nod at the mannequins. |1.45
-One of them gets a new coat, and you're honestly a little jealous. |1.65
-You haven't said more than thank you to anybody in weeks, and it was always for a pretzel. |1.45
-The pretzel woman gives you two pieces that day, and she doesn't say why. |1.95
-# 7 The apartment
-There is one group of people who beat everybody, and they did it in Providence, Rhode Island. |1.25
-They were artists, and the old mill where some of them lived had been torn down to build new shops. |1.45
-One of them, Michael Townsend, had noticed a part of the new mall that didn't seem to be for anything. |1.35
-Behind the walls there was a forgotten room, about seven hundred and fifty square feet, and nobody was using it. |1.45
-So in two thousand and three they decided to live in the mall for one week, and then they just didn't stop. |1.65
-They brought in a couch, and they carried a big china cabinet through the mall in the middle of the day. |1.45
-Nobody asked them anything, because nobody thinks a burglar brings furniture. |1.75
-They ran an extension cord to the mall's own power, and they carried their water up in jugs. |1.35
-Townsend says he used to push an envelope under the office door, with twenty dollars in it, to say thank you. |1.75
-They even built a wall out of cinder blocks to hide the place, and it had a proper front door. |1.45
-They came and went like that for almost four years. |1.95
-# 8 The upgrade
-You think about that china cabinet all night, and in the morning you decide that your real problem is furniture. |1.35
-So you find an empty shop with paper over the windows, and you move in, and you buy a lamp. |1.35
-Then you get a rug, and then a couch, and carrying a couch through a mall really is easier than you'd think. |1.45
-For the first time in three months you sleep lying down, and you wake up feeling like a person. |1.45
-It's so nice that it seems like a waste, because there's nobody here to see it. |1.75
-# 9 How it ends
-That's what happened in Providence too, because one day the artists came back and their PlayStation was gone. |1.35
-It turned out that two of the mall's own guards had found the place, and kicked the door open, and taken it. |1.45
-And then, in two thousand and seven, Townsend brought a friend up to see the place in the middle of the day. |1.45
-They were just about to leave when they heard a walkie talkie on the other side of the door. |1.95
-He got a small charge for trespassing, and he was given a map of the mall with a red line around it. |1.45
-He wasn't allowed to cross that line, and he'd been planning to put in a real kitchen. |1.75
-So that's the answer, and it's a few days if you're messy, and about four years if you're very careful. |1.45
-But almost nobody gets caught by a camera, because what really happens is that you get comfortable. |1.75
-# 10 The guest
-You know all of that, and you still go downstairs on Friday and ask the pretzel woman if she'd like some waffles. |1.65
-She takes off her apron, and she follows you up to the empty shop, and she looks at the lamp and the rug. |1.45
-Then she tells you that it's lovely, and that it's opening on Monday as a mattress store. |1.95
-You hear a walkie talkie, and it's hers, because she also does security on the weekends. |1.95
-She says she's known since the first night, because the photo booth prints its pictures on the outside. |1.95
-So now you've got your own map with your own red line, and it runs right across the parking lot. |1.45
-You stand behind it every day at noon, and she walks all the way out to you with a piece of pretzel. |1.55
-It's raining, and you'd completely forgotten about that. |3.5
+After two weeks you've got a routine, and you feel so clever that you sit down and do the sums. |0.60
+You're saving all of your rent, but you can't cook, so every single meal comes from the food court. |0.60
+Let's say that's twelve dollars, three times a day, which is one thousand and eighty dollars a month. |0.85
+You also need a shower, so you join the gym upstairs, and that's another forty. |0.60
+That still leaves you more than six hundred dollars ahead, and it would be a great plan in any other building. |0.60
+But you live in a place that was built to sell you things, and you walk past all of it in your socks. |0.85
+By the end of the month you own a waffle maker, a telescope and three candles. |0.60
+You've saved eleven dollars. |1.30
+# 5 Night thirty one
+Then on night thirty one, the flashlight stops right outside your photo booth. |0.90
+It doesn't move, and you can see his shoes under the curtain, so you stop breathing. |1.20
+You hear a curtain open, but it's the one next to yours, and he sits down and eats a sandwich. |0.80
+It takes him forty minutes, and he hums the whole time, and you've needed to sneeze since the pickle. |1.20
+# 6 The man under the stairs
+There's a man in Shanghai who did it better, and he didn't even hide very well. |0.50
+In twenty twenty three, he was found living under a staircase in a shopping mall, and he'd been there for about six months. |0.60
+He had a tent and a mattress, and he had a desk with a computer and a proper office chair. |0.60
+A guard had found him near the start, and he'd told the guard that he only needed a quiet place to study. |0.60
+The guard thought that sounded fair, so he let him stay. |1.10
+Then one day in October a different guard looked under the stairs, and that guard called the police. |0.85
+So it isn't really the cameras that you need to worry about, because it's whoever's working on Tuesday. |0.85
+Six months is very good, but it still isn't the record. |0.70
+# 7 The indoor problem
+By the end of the second month, something strange is happening, and it's got nothing to do with the guards. |0.50
+Your mall doesn't have any windows, so you've stopped knowing what the weather's doing, or if there still is any. |0.60
+Let's say the music is a three hour tape, and the doors are open for eleven hours a day. |0.50
+That means you've now heard the same love song more than two hundred times. |1.10
+You know which stair squeaks, and you know when the fountain gets switched off, and you've started to nod at the mannequins. |0.60
+One of them gets a new coat, and you're honestly a little jealous. |0.85
+One night you hear keys, so you run into the shop window, and you stand very still between two of them. |0.80
+The guard shines his light right at you, and he straightens your collar, and he walks on. |1.20
+You haven't said more than thank you to anybody in weeks, and it was always for a pretzel. |0.60
+The pretzel woman gives you two pieces that day, and she doesn't say why. |1.30
+# 8 The apartment
+The longest stay you can find was by a group of artists, and they did it in Providence, Rhode Island. |0.50
+The old mill where some of them lived had been torn down to build new shops. |0.60
+One of them, Michael Townsend, had noticed a part of the new mall that didn't seem to be for anything. |0.60
+Behind the walls there was a forgotten room, about seven hundred and fifty square feet, and nobody was using it. |0.60
+So in two thousand and three they decided to live in the mall for one week, and then they just didn't stop. |0.85
+They brought in a couch, and they carried a big china cabinet through the mall in the middle of the day. |0.60
+Nobody asked them anything, because nobody thinks a burglar brings furniture. |1.10
+They ran an extension cord to the mall's own power, and they carried their water up in jugs. |0.60
+Townsend says he used to push an envelope under the office door, with twenty dollars in it, to say thank you. |1.10
+They even built a wall out of cinder blocks to hide the place, and it had a proper front door. |0.60
+They came and went like that for almost four years. |1.30
+# 9 The upgrade
+You think about that china cabinet all night, and in the morning you decide that your real problem is furniture. |0.60
+So you find an empty shop with paper over the windows, and you move in, and you buy a lamp. |0.60
+Then you get a rug, and then a couch, and carrying a couch through a mall really is easier than you'd think. |0.60
+A guard comes around the corner, and he looks at you, and he holds the door. |1.20
+For the first time in three months you sleep lying down, and you wake up feeling like a person. |0.60
+It's so nice that it seems like a waste, because there's nobody here to see it. |0.60
+So you start to think about having somebody over. |1.20
+# 10 How it ends
+That's what happened in Providence too, because one day the artists came back and their PlayStation was gone. |0.60
+It turned out that two of the mall's own guards had found the place, and kicked the door open, and taken it. |0.60
+And then, in two thousand and seven, Townsend brought a friend up to see the place in the middle of the day. |0.60
+They were just about to leave when they heard a walkie talkie on the other side of the door. |1.30
+He got a small charge for trespassing, and he was given a map of the mall with a red line around it. |0.60
+He wasn't allowed to cross that line, and he'd been planning to put in a real kitchen. |1.10
+So that's the answer, and it's a few days if you're messy, and about four years if you're very careful. |0.60
+But almost nobody gets caught by a camera, because what really happens is that you get comfortable. |1.10
+# 11 The guest
+You know all of that, and you still go downstairs on Friday and ask the pretzel woman if she'd like some waffles. |0.85
+She takes off her apron, and she follows you up to the empty shop, and she looks at the lamp and the rug. |0.60
+Then she tells you that it's lovely, and that it's opening on Monday as a mattress store. |1.30
+You hear a walkie talkie, and it's hers, because she also does security on the weekends. |1.30
+She says she's known since the first night, because the photo booth prints its pictures on the outside. |1.30
+So now you've got your own map with your own red line, and it runs right across the parking lot. |0.60
+You lasted ninety four days, which isn't the record, but it's an awful lot of pretzel. |0.85
+You stand behind it every day at noon, and she walks all the way out to you with a piece of pretzel. |0.85
+It's raining, and you'd completely forgotten about that. |2.80
