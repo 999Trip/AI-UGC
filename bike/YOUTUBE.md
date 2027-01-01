@@ -3,14 +3,14 @@
 Title: Could you power your house with a bike?
 Second choice: I need 48 people to run my house
 
-Thumbnail: out/Teaplop_bike_thumbnail.jpg (8 HOURS, 11 CENTS)
-First two seconds: he is already mid pedal, soaked, wired to a toaster, and the voice says "This toast is powered by your legs."
+Thumbnail: out/Teaplop_bike_thumbnail.jpg ($0 BILL?)
+First two seconds: he throws the $165 bill away while he pedals, and the voice says "You're never paying an electric bill again."
 
 ## Description
 
-Your electric bill is $165 and you own an exercise bike. So you pedal for eight hours, and you make eleven cents.
+Your electric bill is $165, and you own an exercise bike. So you decide to power your whole house with your legs and never pay a bill again. How hard can it be?
 
-How many people would it take to run one normal house? It gets out of hand quickly.
+First you have to make one slice of toast. Then you need a hot shower. Then you need a lot more people on bikes.
 
 Music: "Marty Gots a Plan", "Investigations", "No Good Layabout", "Local Forecast - Elevator" and "Walking Along" by Kevin MacLeod (incompetech)
 License: Creative Commons Attribution 4.0 (CC BY 4.0)

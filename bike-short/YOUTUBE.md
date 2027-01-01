@@ -3,7 +3,7 @@
 Title: Could you power your house with a bike? #shorts
 
 Description:
-Could you power your house with a bike? You pedal for eight hours and make eleven cents. The full video is on my channel.
+Could you power your house with a bike? You get a $165 electric bill, so you decide to never pay one again. The full video is on my channel.
 
 Music: "Marty Gots a Plan", "Investigations" and "No Good Layabout" by Kevin MacLeod (incompetech)
 License: Creative Commons Attribution 4.0 (CC BY 4.0)
