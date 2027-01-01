@@ -43,3 +43,11 @@ tunnel/cold/*.mp4
 bike-short/out/
 bike-short/voice/
 bike-short/sound/*.wav
+mall/out/
+mall/sound/*.wav
+mall/sound/music/*.mp3
+mall/sound/sfx/*.mp3
+mall/voice/*.mp3
+mall/voice/*.wav
+mall/voice/_heard.json
+mall/voice/test_*
