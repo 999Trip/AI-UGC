@@ -1,0 +1,70 @@
+SOUNDS: real recordings, all CC0 (free for commercial use, no credit needed), from Freesound through the FSD50K dataset
+airbrake.mp3  CC0  "WaHi Airbrakes blast.mp3" by chripei  https://freesound.org/s/393663/
+bang.mp3  CC0  "Banging on a door.MP3" by SoundsForHim  https://freesound.org/s/412857/
+birds.mp3  CC0  "Morning birds" by fauzansensei  https://freesound.org/s/414710/
+bubbles.mp3  CC0  "Coffee Bubbling.wav" by totalcult  https://freesound.org/s/388549/
+buspass.mp3  CC0  "Bus Passing.wav" by Hupguy  https://freesound.org/s/138247/
+can.mp3  CC0  "Spray Can Rattle 170428_1483.wav" by megashroom  https://freesound.org/s/390334/
+cardoor.mp3  CC0  "car door outside.wav" by NicoTech  https://freesound.org/s/404300/
+carstart.mp3  CC0  "Car_Start_Drive_2.wav" by Duesenbert  https://freesound.org/s/404431/
+clap.mp3  CC0  "Medium Crowd Clapping 2" by jentlemen  https://freesound.org/s/432329/
+clock.mp3  CC0  "Clock ticking" by Mortifreshman  https://freesound.org/s/237210/
+coin.mp3  CC0  "Clad Quarter 6" by greenvwbeetle  https://freesound.org/s/423337/
+coin2.mp3  CC0  "Clad Quarter 7" by greenvwbeetle  https://freesound.org/s/423336/
+coins.mp3  CC0  "Many Coins Dumped on a Wooden Surface.mp3" by dominictreis  https://freesound.org/s/334969/
+creak.mp3  CC0  "CHAIR,_WOODEN_SQUEAKS2.wav" by rightpurdy  https://freesound.org/s/159645/
+crumple.mp3  CC0  "paper - crumple 01.wav" by Anthousai  https://freesound.org/s/398898/
+dial.mp3  CC0  "Dialling digits, long release.wav" by giddster  https://freesound.org/s/414472/
+ding.mp3  CC0  "ding 1.wav" by organicmanpl  https://freesound.org/s/149270/
+dirt.mp3  CC0  "Footsteps_6_Dirt_shoe.wav" by monte32  https://freesound.org/s/353799/
+dog.mp3  CC0  "DogBarks02.wav" by nickyg11p  https://freesound.org/s/390804/
+doorclose.mp3  CC0  "door_close_JM.wav" by NYCCT_SoundDesign  https://freesound.org/s/350963/
+dooropen.mp3  CC0  "Door Open Close Heavy Wooden Medium Creak Seal Theatre" by LampEight  https://freesound.org/s/402464/
+drill.mp3  CC0  "drill.wav" by Nomadyag  https://freesound.org/s/193059/
+drip.mp3  CC0  "Kitchen sink - dripping faucet.wav" by jodybruchon  https://freesound.org/s/433887/
+duck.mp3  CC0  "squeak duck3.WAV" by samplecat  https://freesound.org/s/11567/
+flag.mp3  CC0  "Wing Flap (Flag Flapping) 4a" by ani_music  https://freesound.org/s/244976/
+gasp.mp3  CC0  "Crowd gasp.wav" by Adam_N  https://freesound.org/s/324895/
+gavel.mp3  CC0  "LowerCrunchyHammerGavel.WAV" by TurtleLG  https://freesound.org/s/80448/
+gravel.mp3  CC0  "footsteps - gravel 01.wav" by Anthousai  https://freesound.org/s/398778/
+hammer.mp3  CC0  "hammering into wood.wav" by 14FPanskaPavlik_Filip  https://freesound.org/s/420054/
+hammer1.mp3  CC0  "Wood - Steel on Wood 1" by ldezem  https://freesound.org/s/386226/
+knock.mp3  CC0  "Door Knock" by Timmeh515  https://freesound.org/s/413270/
+mosquito.mp3  CC0  "Flying Mosquito.wav" by Zywx  https://freesound.org/s/188708/
+mower.mp3  CC0  "Mower_Close_Startup_Idle_Shutoff" by KieranKeegan  https://freesound.org/s/431478/
+mug.mp3  CC0  "Mug slam and slosh.mp3" by Gingie  https://freesound.org/s/345599/
+newspaper.mp3  CC0  "newspaper_open_point.wav" by rambler52  https://freesound.org/s/332112/
+ooh.mp3  CC0  "Gasp 2 with wonder.wav" by jayfrosting  https://freesound.org/s/333398/
+pencil.mp3  CC0  "Pencil writing" by pbharri  https://freesound.org/s/426376/
+piggy.mp3  CC0  "Natural Metal Coin Sound 5.wav" by shnur_  https://freesound.org/s/400116/
+plane.mp3  CC0  "Jet Plane 5" by cliftonmcarlson  https://freesound.org/s/251963/
+pop.mp3  CC0  "Cork pop.wav" by mfearnley  https://freesound.org/s/434143/
+printer.mp3  CC0  "Printing_Quiet Room.wav" by jaredpass24  https://freesound.org/s/235249/
+ring.mp3  CC0  "tele_Ring.wav" by KeeKee  https://freesound.org/s/389604/
+rustle.mp3  CC0  "paper_rustle_2.wav" by StarTowerStudio  https://freesound.org/s/426815/
+scissors.mp3  CC0  "Opening and closing scissors.MP3" by SoundsForHim  https://freesound.org/s/412865/
+scribble.mp3  CC0  "Pencil Drawing on Paper - Closer Aspect" by rylandbrooks  https://freesound.org/s/387927/
+shovel.mp3  CC0  "Forge - Adding coal shortest" by ldezem  https://freesound.org/s/386145/
+shutter.mp3  CC0  "Kamera.wav" by ZhorbE  https://freesound.org/s/403069/
+sidewalk.mp3  CC0  "Footsteps On Sidewalk.wav" by danhelbling  https://freesound.org/s/272380/
+slam.mp3  CC0  "door metal big heavy close kinda slam thud echo offmic.wav" by kyles  https://freesound.org/s/406197/
+splash.mp3  CC0  "Splash Sound.m4a" by SachSmythe  https://freesound.org/s/425824/
+spray.mp3  CC0  "Spray 3.wav" by Adam_N  https://freesound.org/s/164685/
+stairs.mp3  CC0  "creaky_Stairs.wav" by vacuumfan7072  https://freesound.org/s/265754/
+street.mp3  CC0  "Cars Passing By 01.wav" by DCPoke  https://freesound.org/s/387991/
+swish.mp3  CC0  "swing" by ssierra1202  https://freesound.org/s/391952/
+thud.mp3  CC0  "Thump; close.wav" by TylerAM  https://freesound.org/s/389665/
+truckidle.mp3  CC0  "Cars - truck idling and revving.wav" by jodybruchon  https://freesound.org/s/433866/
+truckstart.mp3  CC0  "truck throaty slow start ignition with difficulty.flac" by kyles  https://freesound.org/s/405062/
+typing.mp3  CC0  "Laptop Keyboard" by rylandbrooks  https://freesound.org/s/387930/
+watermove.mp3  CC0  "Water, Gentle Movement.wav" by Daen23  https://freesound.org/s/431627/
+
+MUSIC: free for commercial use WITH this credit in the video description
+"Marty Gots a Plan" Kevin MacLeod (incompetech.com), CC BY 4.0
+"Investigations" Kevin MacLeod (incompetech.com), CC BY 4.0
+"No Good Layabout" Kevin MacLeod (incompetech.com), CC BY 4.0
+"Local Forecast - Elevator" Kevin MacLeod (incompetech.com), CC BY 4.0
+"Walking Along" Kevin MacLeod (incompetech.com), CC BY 4.0
+Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+
+VOICE: Kokoro, voice am_puck, speed 0.9 (Apache 2.0)

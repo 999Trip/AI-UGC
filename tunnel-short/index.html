@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf8><title>short</title><style>@font-face{font-family:Sign;src:url(../tunnel/world/sign.woff2)}@font-face{font-family:SignThin;src:url(../tunnel/world/signthin.woff2)}@font-face{font-family:Pen;src:url(../tunnel/world/pen.woff2)}body{margin:0}</style><canvas id=c></canvas>
+<script>
+// loads the world of tunnel unchanged, except for the replacements in FIX, then short.js on top
+const FIX = {
+  // the lighting map must have the shape of the tall page
+  'stage.js': [["new OffscreenCanvas(480, 270)", "new OffscreenCanvas(480, 853)"], ["fillRect(0, 0, 480, 270)", "fillRect(0, 0, 480, 853)"]],
+};
+const cv = document.getElementById('c'), SS = +(new URLSearchParams(location.search).get('ss') || 1); cv.width = 1080 * SS; cv.height = 1920 * SS; const ctx = cv.getContext('2d');
+(async () => {
+  for (const n of ['lib', 'look', 'chars', 'sets', 'timing', 'kit', 'places', 'stage', 'props', 'ch01', 'ch02', 'ch03', 'ch04', 'ch05', 'ch06', '/captions', '/short']) {
+    const u = n[0] === '/' ? n.slice(1) + '.js' : '../tunnel/world/' + n + '.js'; let s = await (await fetch(u)).text();
+    for (const [a, b] of FIX[n + '.js'] || []) { if (!s.includes(a)) console.log('FIX NOT FOUND in ' + n + ': ' + a.slice(0, 60)); s = s.replace(a, () => b); }
+    const e = document.createElement('script'); e.textContent = s; document.head.appendChild(e);
+  }
+  await Promise.all(['Sign', 'SignThin', 'Pen'].map(n => document.fonts.load('40px ' + n))); window.READY = 1;
+})();
+</script>
